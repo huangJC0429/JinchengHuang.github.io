@@ -94,6 +94,7 @@ Acong Zhang, **Jincheng Huang**\*, Ping Li, Kai Zhang
 - *2024.11* Tencent Scholarship.
 - *2026.04* “Academic Newcomer” Graduate Student Honor Award.
 - *2026.05* ICML Silver Reviewer Award.
+- *2026.10* NeurIPS 2026 Financial Assistance Award.
 
 # ✨ Internship
 
