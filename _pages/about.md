@@ -83,7 +83,7 @@ Semantic consistency for graph representation learning. **IJCNN 2022.** [[Paper]
 
 **Jincheng Huang**, Ping Li, Kai Zhang
 
-Generalized Graph Structure Learning
+Generalized Graph Structure Learning. **AAAI 2027.**
 
 Jiayang Su, Mengmeng Zhan, Tao Tong, Jiangzhang Gan, **Jincheng Huang**\#
 
