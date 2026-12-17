@@ -28,8 +28,9 @@ I am currently working on trustworthy graph learning, with a focus on calibratio
 -->
 
 # 🤗 News
+- *2026.12*: &nbsp;🎉🎉🎉 One paper is accepted by ICLR 2027！
+- *2026.11*: &nbsp;🎉🎉🎉 One paper is accepted by AAAI 2027！
 - *2026.09*: &nbsp;🎉🎉🎉 One paper is accepted by NeurIPS 2026！
-- *2026.09*: &nbsp; Invited to serve as an Area Chair for ICLR 2027.
 - *2026.05*；&nbsp;🎉🎉🎉 Awarded the ICML 2026 Silver Reviewer Award！
 - *2026.01*: &nbsp;🎉🎉🎉 One paper is accepted by ICLR 2026！
 - *2026.01*: &nbsp; Invited to serve as an Area Chair for IJCNN 2026.
@@ -40,7 +41,11 @@ I am currently working on trustworthy graph learning, with a focus on calibratio
 
 # 📖 Selected Publications
 
-\* indicates equal contribution
+\# indicates corresponding author, \* indicates equal contribution
+
+Does AI-Generated Video Detection Really Need Temporal Modeling? **ICLR 2027** [[Paper]]() [[Code]]()
+
+**Jincheng Huang**, Wei Shang, Dongliang Zhu, Zhiyuan Li, Shengfeng He
 
 Understanding and Mitigating Under-Confidence in GNNs from the Final Layer. **NeurIPS 2026** [[Paper]]() [[Code]]()
 
@@ -77,6 +82,10 @@ Revisiting the role of heterophily in graph representation learning: An edge cla
 Semantic consistency for graph representation learning. **IJCNN 2022.** [[Paper]]([https://dl.acm.org/doi/abs/10.1145/3603378](https://ieeexplore.ieee.org/abstract/document/9892167/)) [[Code]]()
 
 **Jincheng Huang**, Ping Li, Kai Zhang
+
+Generalized Graph Structure Learning
+
+Jiayang Su, Mengmeng Zhan, Tao Tong, Jiangzhang Gan, **Jincheng Huang**\#
 
 Building Shortcuts between Distant Nodes with Biaffine Mapping for Graph Convolutional Networks. **ACM TKDD 2023.** [[Paper]](https://dl.acm.org/doi/abs/10.1145/3650113) [[Code]]()
 
